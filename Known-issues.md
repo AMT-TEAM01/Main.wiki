@@ -4,6 +4,6 @@ We try to use environnement variable for setting the region, so we try with AWS_
 
 # Lack of DTO
 
-We didn't implement a DTO, thus not respecting the standards. The reason being that we focused on making the whole thing work first, and only then applying the standards. Due to the time constraints, we don't feel like going through another cycle of implementing and testing, just for something that, at the end of the day, won't produce any change for anyone who uses the service. 
+We didn't implement a DTO, thus not respecting the standards. The reason being that we focused on making the whole thing work first, and only then applying the standards. Due to the time constraints, we didn't feel like going through another cycle of implementing and testing, just for something that, at the end of the day, won't produce any change for anyone who uses the service. 
 
 Ideally, it is definitely something that should be implemented. Not doing that will make the project way harder to maintain as it grows. It just isn't the primary focus on that sprint. 
