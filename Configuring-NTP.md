@@ -1,0 +1,3 @@
+After some research, we found out that a correct NTP configuration is necessary only on the host and not in the images/containers, based on this source : https://stackoverflow.com/a/24568137 and https://stackoverflow.com/questions/22800624/will-docker-container-auto-sync-time-with-the-host-machine#comment34898836_22820278
+
+In other words, the docker containers all base their local time on the time of the host machine. If there is a drift, the said drift will happen on the host and affect all the containers the same way. That drift, if big enough, will start causing issues with connectivity to online services. It is important to make sure that the host machine is up to date with its current time. 
