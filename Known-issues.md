@@ -12,4 +12,8 @@ Ideally, it is definitely something that should be implemented. Not doing that w
 
 Currently the main app lacks a separated testing module. We decided going against the implementation of additional tests, as we deem it redundant. Managing to make the current Main run in the IDE and display its "It works" message is functionally identical to doing `mvn test`. It is obviously not something that should be the norm. If the Main app were to actually become something else than "upload an image, analyze it and upload the result", the tests would be welcome. It would require more code, and refactoring the code would also come with the danger of breaking it. Having tests there wouldn't just be welcome, but necessary to spare everyone a lot of time.
 
-In short, no tests because the scope is too small to be worth it. If the scope would grow, converting the current Main app into tests wouldn't take too long and would be way more useful. 
+In short, no tests because the scope is too small to be worth it. If the scope would grow, converting the current Main app into tests wouldn't take too long and would be way more useful.
+
+# Hardcoded bucketname in the micro-services
+
+We use a hard-coded bucket name in the code of the micro-services, it would be a better idea to pass the bucketname as a parameter of the executable. With that it would be more flexible. 
