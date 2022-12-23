@@ -14,4 +14,4 @@ The tests are using jUnit 5. The deployment is made using shade plugin, so all t
 
 ## Docker registery
 
-We use ghcr for storing our images. We chose this because all the collaborators of the micro-services have access to it with their github action and dont need another account like for example dockerhub.
+We use ghcr for storing our images. We chose this because all the collaborators of the micro-services have access to it with their github action and dont need another account like for example dockerhub. We choose to keep the visibility of the packages to private because there is a lot of new versions and not all of them are functionnal.
